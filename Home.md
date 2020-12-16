@@ -1,10 +1,10 @@
 Welcome to the the-upgrade-mod-1.15.2 wiki!
 
-1.16 mods for   ### [-------40%------] of mods 
+1.16 mods for   ### [-------50%------] of mods 
 
 the wiki is on Progress ( for special blocks/items the rest you can visit the official minecraft wiki )
 
-###  [nether 2 ] ( ver indev not alpha 1)
+###  [nether 2 ]
 
 yes the mods add a dimension... for the new biomes and ..the tree ( tree spawn in nether are imposible )
 
@@ -24,5 +24,5 @@ respawn ancore ( in build  indev ver)
 
 open gui -) add glowstone in slot 1 
 press the button 
-success you spawn point is 1 block on top on ancore
+success you did it you spawn point is 1 block on top on ancore
 
